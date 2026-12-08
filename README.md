@@ -1,4 +1,4 @@
-# task C language (PUBG-Change)
+# C Change Calculator
 
 
 This is a simple C program that calculates the change (in US currency) that should be returned to a customer, given the amount of money provided and the price of the item. The program uses greedy algorithm to determine the minimum number of coins needed to make change.
